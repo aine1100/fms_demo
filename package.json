@@ -10,14 +10,14 @@
     "api-gateway"
   ],
   "scripts": {
-    "dev:gateway": "npm run dev --workspace=@fms/api-gateway",
-    "dev:auth": "npm run dev --workspace=@fms/auth-service",
-    "dev:customer": "npm run dev --workspace=services/customer",
-    "dev:extinguisher": "npm run dev --workspace=services/extinguisher",
-    "dev:notification": "npm run dev --workspace=services/notification",
-    "dev:payment": "npm run dev --workspace=services/payment",
-    "dev:inspection": "npm run dev --workspace=services/inspection",
-    "dev:rules": "npm run dev --workspace=services/rules",
+    "dev:gateway": "node init && npm run dev --workspace=@fms/api-gateway",
+    "dev:auth": "node init && npm run dev --workspace=@fms/auth-service",
+    "dev:customer": "node init && npm run dev --workspace=services/customer",
+    "dev:extinguisher": "node init && npm run dev --workspace=services/extinguisher",
+    "dev:notification": "node init && npm run dev --workspace=services/notification",
+    "dev:payment": "node init && npm run dev --workspace=services/payment",
+    "dev:inspection": "node init && npm run dev --workspace=services/inspection",
+    "dev:rules": "node init && npm run dev --workspace=services/rules",
     "db:push": "npm run db:push --workspaces --if-present",
     "db:generate": "npm run db:generate --workspaces --if-present",
     "db:migrate": "npm run db:migrate --workspaces --if-present"
